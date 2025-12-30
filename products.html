@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Products</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+    body {
+        background-image: url('images/background1.jpg');
+        background-size: cover;
+        background-attachment: fixed;
+        background-position: center;
+        min-height: 100vh; 
+        display: flex;
+        flex-direction: column;
+        margin: 0;
+        color: white; 
+    }
+    
+    .product {
+        background: rgba(255, 255, 255, 0.1) !important;
+        backdrop-filter: blur(5px); 
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: white;
+        text-align: center;
+        padding: 20px;
+        border-radius: 10px;
+    }
+    
+    .product img {
+        background: transparent !important;
+        border-radius: 5px;
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .products {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+        padding: 20px;
+    }
+    
+    button {
+        background: rgba(255, 255, 255, 0.2);
+        color: white;
+        border: 1px solid white;
+        padding: 10px 20px;
+        border-radius: 4px;
+        cursor: pointer;
+        margin-top: 10px;
+        font-size: 16px;
+    }
+    
+    button:hover {
+        background: rgba(255, 255, 255, 0.3);
+    }
+    
+    header, footer {
+        background: rgba(0, 0, 0, 0.7) !important;
+    }
+    
+    nav a {
+        color: white !important;
+        text-decoration: none;
+        margin: 0 15px;
+        padding: 5px 10px;
+        border-radius: 3px;
+    }
+    
+    nav a:hover {
+        background: rgba(255, 255, 255, 0.2);
+    }
+    
+    .cart-info {
+        background: rgba(0, 0, 0, 0.5);
+        padding: 10px;
+        margin-top: 10px;
+        border-radius: 5px;
+        display: inline-block;
+    }
+</style>
+
+</head>
+<body>
+<header>
+<h1>Our Products</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="cart-info">
+    <span> Cart Items: <span id="cartCount">0</span> </span>| 
+    <a href="index.html" style="color: #f39c12; text-decoration: underline;">View Cart</a>
+</div>
+</header>
+
+<main>
+<section class="products">
+<article class="product">
+<img src="images/shoe1.jpg" alt="Sneakers" width="200">
+<h3>Classic Sneakers</h3>
+<p>KES 3,500</p>
+<button onclick="addToCart('Classic Sneakers', 3500)">Add to Cart</button>
+</article>
+
+<article class="product">
+<img src="images/shoe2.jpg" alt="Boots" width="200">
+<h3>Leather Boots</h3>
+<p>KES 5,500</p>
+<button onclick="addToCart('Leather Boots', 5500)">Add to Cart</button>
+</article>
+
+<article class="product">
+<img src="images/shoe3.jpg" alt="Loafers" width="200">
+<h3>Loafers</h3>
+<p>KES 4,500</p>
+<button onclick="addToCart('Loafers', 4500)">Add to Cart</button>
+</article>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2025 The Unmasked Shoe</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
